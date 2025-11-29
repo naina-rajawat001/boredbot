@@ -1,4 +1,13 @@
-body {
+
+
+
+body{
+  margin: 0;
+  padding: 0;
+}
+
+
+main{
     /* uigradients.com */
     background: #bdc3c7;  /* fallback for old browsers */
     background: -webkit-linear-gradient(to top, #2c3e50, #bdc3c7);  /* Chrome 10-25, Safari 5.1-6 */
@@ -12,19 +21,24 @@ body {
 }
 
 button {
-    height: 100px;
-    width: 100px;
+    height: 90px;
+    width: 90px;
     border-radius: 50%;
     background-color: rgb(237, 239, 241);
     box-shadow: 0 0 20px #2c3e50;
     border: 2px solid #22303d;
     cursor: pointer;
     font-size: large;
-    font-weight: 800;
 }
 
-h4 {
-  font-size: 26px;
+p {
+  font-size: 22px;
   margin: 50px;
   font-style: italic;
+}
+
+.fun{
+  background: #fc4a1a;;
+  background: -webkit-linear-gradient(to left, #f7b733, #fc4a1a);
+  background: linear-gradient(to left, #f7b733, #fc4a1a);  
 }
