@@ -7,7 +7,6 @@ let url = "https://apis.scrimba.com/bored/api/activity";
 
 
 
-
 button.onclick = () => {
 fetch(url)
     .then(async res => await res.json())
